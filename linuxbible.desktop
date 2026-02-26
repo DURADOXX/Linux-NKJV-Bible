@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Linux Bible
+Comment=NKJV Bible Application
+# Path to your executable
+Exec=/home/lb/Applications/LinuxBible
+# Path to your icon
+Icon=/home/lb/Applications/icon.png
+Terminal=false
+Categories=Education;Office;
+Keywords=Bible;NKJV;Scripture;
